@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T20:35:00Z",
+  "_captured_run_id": "r_fe12bbf262c547a181349026879b6c5c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ctn27.t_frdsm (7 rows, 8 columns).",
+    "NOTE: Table DSM_2701 created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "WARNING:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

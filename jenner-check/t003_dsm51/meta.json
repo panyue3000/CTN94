@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dsm51",
+  "source_file": "2_2_ DSM_51.sas",
+  "source_blob_sha": "e9f488c5e4e68814055aa910c19b5a52cb996d99",
+  "source_commit": "2bfa8901eff12f515c78487e29623b61da64f60c",
+  "notes": "CTN51 DSM-IV substance-use severity scores (opioid/alcohol/amphetamine/cannabis/cocaine/sedative, 1=Severe..4=None) pulled from CTN51.DSM via PROC SQL, then the %DSM_A macro is called once per substance to collapse the 4-point severity scale into a binary any-disorder flag (4=None -> 0, 1/2/3 -> 1). Mock CTN51.DSM (8 rows) was built inline via LIBNAME (work) + DATALINES, matching the real column shapes with synthetic severity scores only -- no real trial participant data. Script logic and PROC options unchanged from the original."
+}

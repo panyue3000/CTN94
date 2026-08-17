@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_urine_temp",
+  "source_file": "4 URINE TEMPERATURE.sas",
+  "source_blob_sha": "8be047120321b40404fbd461930ff2dec10f5377",
+  "source_commit": "2bfa8901eff12f515c78487e29623b61da64f60c",
+  "notes": "Urine-drug-screen sample temperature check, harmonized across the CTN27, CTN30, and CTN51 sub-studies. The %URI macro recodes the 99 (not-assessed) sentinel to missing and is called once per source; PROC SQL renames each source's raw temperature column to URI_TEMP; CTN51 additionally derives two test-failure flags via CASE WHEN; a final DATA step stacks all three, filters to baseline visits, and PROC FREQ crosstabs by PROJECT. Mock CTN27.T_FRUDSAB, CTN30.T_FRUDS, and CTN51.UDS datasets were built inline via LIBNAME (work) + DATALINES, matching the real column shapes with synthetic values only. Script logic and PROC options unchanged from the original."
+}

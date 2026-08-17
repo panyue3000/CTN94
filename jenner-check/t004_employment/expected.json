@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-17T20:30:00Z",
+  "_captured_run_id": "r_48d848294ad144ebacc1bc76c10fc0a0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table JOB30_0 created.",
+    "NOTE: Table JOB51_0 created.",
+    "NOTE: Wrote JOB51 (5 rows, 7 columns).",
+    "NOTE: Wrote JOB (9 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "WARNING:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

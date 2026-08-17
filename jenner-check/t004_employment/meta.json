@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_employment",
+  "source_file": "5_ Employment.sas",
+  "source_blob_sha": "952d8fb89030d89d1d0b195f91c52a2afa210a9b",
+  "source_commit": "2bfa8901eff12f515c78487e29623b61da64f60c",
+  "notes": "Employment status, income, and living-arrangement stability harmonized across CTN30 and CTN51: for each sub-study a PROC SQL FULL JOIN across two or three source tables buckets a raw ASI employment code into a 5-level JOB category via CASE WHEN and derives an IS_LIVINGSTABLE flag from a housing-arrangement code, then a combine step filters to baseline visits. The %JOB macro (a 97=refused-to-missing recode) is exercised on CTN51. Mock CTN30.t_frASL2/T_FRASL3/T_FRASL9 and CTN51.ASE/ASF datasets were built inline via LIBNAME (work) + DATALINES, matching the real column shapes with synthetic values only -- no real trial participant data. Script logic and PROC options unchanged from the original."
+}

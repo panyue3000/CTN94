@@ -1,0 +1,182 @@
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+PROJECT    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+30                 6    100.00            6       100.00
+
+                                          Cumulative    Cumulative
+WHO             Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0201-08-2001            1     16.67            1        16.67
+0201-08-2002            1     16.67            2        33.33
+0201-08-2003            1     16.67            3        50.00
+0201-08-2004            1     16.67            4        66.67
+0201-08-2005            1     16.67            5        83.33
+0201-08-2006            1     16.67            6       100.00
+
+                                   Cumulative    Cumulative
+visit    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+BL               5     83.33            5        83.33
+FU1              1     16.67            6       100.00
+
+                                  Cumulative    Cumulative
+JOB0    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               2     33.33            2        33.33
+2               1     16.67            3        50.00
+4               1     16.67            4        66.67
+5               1     16.67            5        83.33
+7               1     16.67            6       100.00
+
+                                         Cumulative    Cumulative
+JOB            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0UNEMPLOYED            1     16.67            1        16.67
+1FULL TIME             2     33.33            3        50.00
+2PART TIME             1     16.67            4        66.67
+3STUDENT               1     16.67            5        83.33
+4OTHER                 1     16.67            6       100.00
+
+                                    Cumulative    Cumulative
+INCOME    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 2     33.33            2        33.33
+800               1     16.67            3        50.00
+1200              1     16.67            4        66.67
+2400              1     16.67            5        83.33
+2600              1     16.67            6       100.00
+
+                                             Cumulative    Cumulative
+IS_LIVINGSTABLE    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                          2     33.33            2        33.33
+1                          4     66.67            6       100.00
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+PROJECT    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+51                 5    100.00            5       100.00
+
+                                          Cumulative    Cumulative
+WHO             Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0301-02-3001            1     20.00            1        20.00
+0301-02-3002            1     20.00            2        40.00
+0301-02-3003            1     20.00            3        60.00
+0301-02-3004            1     20.00            4        80.00
+0301-02-3005            1     20.00            5       100.00
+
+                                   Cumulative    Cumulative
+VISIT    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+00               4     80.00            4        80.00
+01               1     20.00            5       100.00
+
+                                  Cumulative    Cumulative
+JOB0    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1               2     40.00            2        40.00
+3               1     20.00            3        60.00
+6               1     20.00            4        80.00
+7               1     20.00            5       100.00
+
+                                         Cumulative    Cumulative
+JOB            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0UNEMPLOYED            1     20.00            1        20.00
+1FULL TIME             2     40.00            3        60.00
+2PART TIME             1     20.00            4        80.00
+4OTHER                 1     20.00            5       100.00
+
+                                    Cumulative    Cumulative
+INCOME    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 1     20.00            1        20.00
+900               1     20.00            2        40.00
+1500              1     20.00            3        60.00
+2200              1     20.00            4        80.00
+2300              1     20.00            5       100.00
+
+                                             Cumulative    Cumulative
+IS_LIVINGSTABLE    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                          2     40.00            2        40.00
+1                          3     60.00            5       100.00
+                                                   The FREQ Procedure
+
+Table of VISIT by JOB
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+VISIT |0UNEMPLOYED | 1FULL TIME | 2PART TIME |     4OTHER |       Total
+------+------------+------------+------------+------------+------------
+00    |          1 |          1 |          1 |          1 |           4
+      |      20.00 |      20.00 |      20.00 |      20.00 |       80.00
+      |      25.00 |      25.00 |      25.00 |      25.00 |      100.00
+      |     100.00 |      50.00 |     100.00 |     100.00 |       80.00
+------+------------+------------+------------+------------+------------
+01    |          0 |          1 |          0 |          0 |           1
+      |       0.00 |      20.00 |       0.00 |       0.00 |       20.00
+      |       0.00 |     100.00 |       0.00 |       0.00 |      100.00
+      |       0.00 |      50.00 |       0.00 |       0.00 |       20.00
+------+------------+------------+------------+------------+------------
+Total |          1 |          2 |          1 |          1 |           5
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+PROJECT    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+30                 5     55.56            5        55.56
+51                 4     44.44            9       100.00
+
+                                          Cumulative    Cumulative
+WHO             Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0201-08-2001            1     11.11            1        11.11
+0201-08-2002            1     11.11            2        22.22
+0201-08-2003            1     11.11            3        33.33
+0201-08-2004            1     11.11            4        44.44
+0201-08-2005            1     11.11            5        55.56
+0301-02-3001            1     11.11            6        66.67
+0301-02-3002            1     11.11            7        77.78
+0301-02-3003            1     11.11            8        88.89
+0301-02-3004            1     11.11            9       100.00
+
+                                   Cumulative    Cumulative
+visit    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+00               4     44.44            4        44.44
+BL               5     55.56            9       100.00
+
+                                         Cumulative    Cumulative
+JOB            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0UNEMPLOYED            2     22.22            2        22.22
+1FULL TIME             2     22.22            4        44.44
+2PART TIME             2     22.22            6        66.67
+3STUDENT               1     11.11            7        77.78
+4OTHER                 2     22.22            9       100.00
+
+                                    Cumulative    Cumulative
+INCOME    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 3     33.33            3        33.33
+800               1     11.11            4        44.44
+900               1     11.11            5        55.56
+1200              1     11.11            6        66.67
+1500              1     11.11            7        77.78
+2200              1     11.11            8        88.89
+2400              1     11.11            9       100.00
+
+                                             Cumulative    Cumulative
+IS_LIVINGSTABLE    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                          4     44.44            4        44.44
+1                          5     55.56            9       100.00

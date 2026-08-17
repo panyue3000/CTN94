@@ -1,0 +1,24 @@
+{
+  "_captured_at": "2026-08-17T20:20:00Z",
+  "_captured_run_id": "r_7f7b2c8b9d83433f946be2010c4a39b1",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table URINE27_0 created.",
+    "NOTE: Table URINE30_0 created.",
+    "NOTE: Table URINE51_0 created.",
+    "NOTE: Wrote URI ("
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable UDS003 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable UDS003 in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable UDTEMP1 in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}
