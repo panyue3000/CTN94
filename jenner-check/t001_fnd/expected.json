@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-08-17T20:15:00Z",
+  "_captured_run_id": "r_d69a9fd9b03143e09c023adc465c9218",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote ctn51.fnd (10 rows, 9 columns).",
+    "NOTE: Table FND_01 created.",
+    "NOTE: Table FND_30_01 created.",
+    "NOTE: Wrote FND (18 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable CIG_DAY in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

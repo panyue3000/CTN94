@@ -1,0 +1,94 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library CTN27 uses 1 concatenated paths.
+NOTE: Library CTN30 uses 1 concatenated paths.
+NOTE: Library CTN51 uses 1 concatenated paths.
+NOTE: DATA ctn27.t_frudsab
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote ctn27.t_frudsab (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ctn30.t_fruds
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote ctn30.t_fruds (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ctn51.uds
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote ctn51.uds (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table URINE27_0 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA URI27
+
+WARNING: The variable UDS003 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 5 rows from URINE27_0.
+NOTE: Wrote URI27 (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table URINE30_0 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA URI30
+
+WARNING: The variable UDS003 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 4 rows from URINE30_0.
+NOTE: Wrote URI30 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table URINE51_0 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA URI51
+
+WARNING: The variable UDTEMP1 in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 5 rows from URINE51_0.
+NOTE: Wrote URI51 (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA URI
+
+
+NOTE: Read 5 rows from URI27.
+NOTE: Read 4 rows from URI30.
+NOTE: Read 5 rows from URI51.
+NOTE: Wrote URI (11 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

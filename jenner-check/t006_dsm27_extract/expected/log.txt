@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library CTN27 uses 1 concatenated paths.
+NOTE: DATA ctn27.t_frdsm
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote ctn27.t_frdsm (7 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table DSM_2701 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

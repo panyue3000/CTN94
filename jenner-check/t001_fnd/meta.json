@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_fnd",
+  "source_file": "1_ FND.sas",
+  "source_blob_sha": "815aac8070a81a198355b7d01f13fc14fa6eb92a",
+  "source_commit": "2bfa8901eff12f515c78487e29623b61da64f60c",
+  "notes": "Fagerstrom Test for Nicotine Dependence (FND) extract/harmonization across CTN51 and CTN30 sub-studies: PROC SQL builds a summed FND score and a smoking-status flag from CTN51.FND, a second PROC SQL derives smoking status from CTN30.T_FRASL4, then a DATA step stacks both into the combined FND dataset and PROC FREQ crosstabs by PROJECT. Mock CTN51.FND (10 rows) and CTN30.T_FRASL4 (8 rows) datasets were built inline via LIBNAME (work) + DATALINES, matching the real column shapes with synthetic values only -- no real trial participant data. Script logic and PROC options unchanged from the original."
+}

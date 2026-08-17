@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library CTN51 uses 1 concatenated paths.
+NOTE: Library CTN30 uses 1 concatenated paths.
+NOTE: DATA ctn51.fnd
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote ctn51.fnd (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ctn30.t_frasl4
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote ctn30.t_frasl4 (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $CIG_DAY_ defined (4 ranges).
+NOTE: PROC SQL 
+
+NOTE: Table FND_01 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Table FND_30_01 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA FND
+
+WARNING: The variable CIG_DAY in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 10 rows from FND_01.
+NOTE: Read 8 rows from FND_30_01.
+NOTE: Wrote FND (18 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

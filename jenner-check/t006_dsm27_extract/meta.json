@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_dsm27_extract",
+  "source_file": "2_0_ DSM_27.sas",
+  "source_blob_sha": "b3c31776a623cbb2c9fb2f064de8439826617c85",
+  "source_commit": "2bfa8901eff12f515c78487e29623b61da64f60c",
+  "notes": "CTN27 DSM-IV checklist extract (opiates, alcohol, amphetamines, cannabis, cocaine, sedatives -- 1=Dependence, 2=Abuse, 3=No diagnosis) pulled from CTN27.T_FRDSM via PROC SQL, then PROC FREQ tabulates each of the six substance-class diagnosis codes. This is the opening extract from the file's larger DSM-27 harmonization pipeline; the self-contained portion was bundled (the later exclusion/inclusion-criteria joins and dedup logic that follow it depend on additional source tables not modeled here). Mock CTN27.T_FRDSM (7 rows) was built inline via LIBNAME (work) + DATALINES, matching the real column shapes with synthetic diagnosis codes only -- no real trial participant data. Script logic and PROC options unchanged from the original."
+}
